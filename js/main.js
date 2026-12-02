@@ -1,5 +1,5 @@
 /* ==========================================================================
-   JENNA AUTO — Script principal (JavaScript natif, sans framework)
+   JANNA AUTO — Script principal (JavaScript natif, sans framework)
    ========================================================================== */
 
 "use strict";

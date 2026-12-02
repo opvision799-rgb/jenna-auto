@@ -1,6 +1,6 @@
-# Jenna Auto — Showroom de véhicules premium
+# Janna Auto — Showroom de véhicules premium
 
-Site vitrine moderne et premium pour le showroom **Jenna Auto** (Alger),
+Site vitrine moderne et premium pour le showroom **Janna Auto** (Alger),
 réalisé en **HTML5 sémantique, CSS3 natif et JavaScript vanilla** —
 sans React, sans framework, sans build step.
 
@@ -31,7 +31,7 @@ sans React, sans framework, sans build step.
 
 - **Inventaire** : modifiez le tableau `CARS` en tête de `js/main.js`
   (nom, prix, année, kilométrage, photos dans `images/`, etc.)
-- **Coordonnées** : recherchez `+213`, `jenna-auto.dz` et l'adresse dans
+- **Coordonnées** : recherchez `+213`, `janna-auto.dz` et l'adresse dans
   `index.html` (header, section contact, footer, WhatsApp)
 - **Couleurs / typos** : variables CSS dans `:root` de `css/style.css`
 - **Envoi réel du formulaire** : le submit est simulé dans `initContactForm()`

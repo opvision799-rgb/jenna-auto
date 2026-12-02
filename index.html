@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jenna Auto — Showroom de véhicules premium à Alger</title>
+  <meta name="description" content="Jenna Auto, showroom de voitures premium et occasions haut de gamme à Alger. Achat, vente, financement, assurance et entretien de véhicules d'exception." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0f'/%3E%3Cpath d='M32 10 L50 32 L32 54 L14 32 Z' fill='none' stroke='%23c9a25e' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='26' fill='%23e6c98a' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-logo">
+      <span class="preloader-mark">J</span>
+      <span class="preloader-name">JENNA<em>AUTO</em></span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo" aria-label="Jenna Auto — Accueil">
+        <svg class="logo-emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 6 L54 32 L32 58 L10 32 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M32 16 L45 32 L32 48 L19 32 Z" fill="currentColor" opacity=".18"/>
+          <text x="32" y="40" class="logo-letter" text-anchor="middle">J</text>
+        </svg>
+        <span class="logo-text">JENNA<em>AUTO</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link is-active">Accueil</a></li>
+          <li><a href="#vehicules" class="nav-link">Véhicules</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-gold btn-sm nav-cta">Réserver un essai</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+213770000000" class="header-phone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <span>+213 (0) 770 00 00 00</span>
+        </a>
+        <a href="#contact" class="btn btn-gold btn-sm header-cta">Réserver un essai</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="kicker reveal"><span class="kicker-line"></span>Showroom premium · Alger</p>
+        <h1 class="hero-title reveal" data-delay="1">
+          L'art de conduire<br /><em>l'exception.</em>
+        </h1>
+        <p class="hero-lead reveal" data-delay="2">
+          Jenna Auto sélectionne pour vous des véhicules d'occasion et récents
+          rigoureusement inspectés. Achat, vente, financement et livraison —
+          une expérience automobile pensée comme un sur-mesure.
+        </p>
+        <div class="hero-actions reveal" data-delay="3">
+          <a href="#vehicules" class="btn btn-gold">Découvrir la collection
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Nous contacter</a>
+        </div>
+      </div>
+
+      <div class="hero-stats reveal" data-delay="4">
+        <div class="container hero-stats-grid">
+          <div class="stat">
+            <span class="stat-value"><span data-count="15">0</span><i>+</i></span>
+            <span class="stat-label">Années d'expérience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value"><span data-count="850">0</span><i>+</i></span>
+            <span class="stat-label">Clients satisfaits</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value"><span data-count="320">0</span><i>+</i></span>
+            <span class="stat-label">Véhicules vendus</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value"><span data-count="4.9" data-decimals="1">0</span><i>/5</i></span>
+            <span class="stat-label">Note moyenne</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#vehicules" class="scroll-hint" aria-label="Défiler vers les véhicules">
+        <span class="scroll-hint-line"></span>
+      </a>
+    </section>
+
+    <!-- ==================== MARQUEE MARQUES ==================== -->
+    <div class="marquee" aria-label="Nos marques">
+      <div class="marquee-track">
+        <ul class="marquee-list">
+          <li>Mercedes-Benz</li><li class="dot" aria-hidden="true"></li>
+          <li>BMW</li><li class="dot" aria-hidden="true"></li>
+          <li>Audi</li><li class="dot" aria-hidden="true"></li>
+          <li>Porsche</li><li class="dot" aria-hidden="true"></li>
+          <li>Cadillac</li><li class="dot" aria-hidden="true"></li>
+          <li>Ferrari</li><li class="dot" aria-hidden="true"></li>
+          <li>Range Rover</li><li class="dot" aria-hidden="true"></li>
+          <li>Acura</li><li class="dot" aria-hidden="true"></li>
+        </ul>
+        <ul class="marquee-list" aria-hidden="true">
+          <li>Mercedes-Benz</li><li class="dot"></li>
+          <li>BMW</li><li class="dot"></li>
+          <li>Audi</li><li class="dot"></li>
+          <li>Porsche</li><li class="dot"></li>
+          <li>Cadillac</li><li class="dot"></li>
+          <li>Ferrari</li><li class="dot"></li>
+          <li>Range Rover</li><li class="dot"></li>
+          <li>Acura</li><li class="dot"></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ==================== VÉHICULES ==================== -->
+    <section class="section" id="vehicules">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-line"></span>Notre collection</p>
+          <h2>Des véhicules <em>d'exception</em>, sélectionnés un par un</h2>
+          <p class="section-sub">Chaque véhicule passe un contrôle en 150 points avant d'intégrer
+            notre showroom. Garanties, historique vérifié et essai routier inclus.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrer les véhicules">
+          <button class="filter is-active" data-filter="tous" role="tab" aria-selected="true">Tous</button>
+          <button class="filter" data-filter="berline" role="tab" aria-selected="false">Berlines</button>
+          <button class="filter" data-filter="suv" role="tab" aria-selected="false">SUV</button>
+          <button class="filter" data-filter="sportive" role="tab" aria-selected="false">Sportives</button>
+        </div>
+
+        <div class="cars-grid" id="carsGrid">
+          <noscript><p class="noscript-msg">Activez JavaScript pour parcourir notre inventaire en direct.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-line"></span>Nos services</p>
+          <h2>Bien plus qu'un showroom, <em>un accompagnement complet</em></h2>
+          <p class="section-sub">De la sélection du véhicule à la livraison chez vous,
+            nous prenons en charge chaque étape avec exigence et transparence.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.8 12.2 8.7-8.7M15 8l3 3M18 5l1.5 1.5"/></svg>
+            </div>
+            <h3>Achat &amp; vente premium</h3>
+            <p>Estimation gratuite de votre véhicule et accès à une sélection
+             exclusive de berlines, SUV et sportives haut de gamme.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal" data-delay="1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+            </div>
+            <h3>Financement sur mesure</h3>
+            <p>Crédit, leasing ou paiement échelonné : nos partenaires bancaires
+              élaborent des formules adaptées à votre budget.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal" data-delay="2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2 4 5.5v5.2c0 4.9 3.4 9.5 8 10.8 4.6-1.3 8-5.9 8-10.8V5.5L12 2Z"/><path d="m9 11.5 2.2 2.2L15.5 9"/></svg>
+            </div>
+            <h3>Assurance &amp; garanties</h3>
+            <p>Garanties mécaniques jusqu'à 24 mois et assurances tous risques
+              négociées avec les meilleurs assureurs.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg>
+            </div>
+            <h3>Entretien &amp; réparation</h3>
+            <p>Atelier agréé multimarque : révision, carrosserie et
+              préparation esthétique haut de gamme avant chaque livraison.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal" data-delay="1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="m9.5 12.5 2 2 4.5-4.5"/></svg>
+            </div>
+            <h3>Reprise &amp; estimation</h3>
+            <p>Reprise de votre ancien véhicule au meilleur prix du marché,
+              expertise objective et paiement immédiat.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal" data-delay="2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M1 7h13v10H1zM14 10h4l3 3v4h-7z"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+            <h3>Livraison à domicile</h3>
+            <p>Votre véhicule livré prêt à rouler où vous le souhaitez,
+              dans tout le périmètre d'Alger et au-delà.</p>
+            <a href="#contact" class="service-link">En savoir plus <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== À PROPOS ==================== -->
+    <section class="section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-frame"></div>
+          <img src="images/showroom.jpg" alt="Intérieur du showroom Jenna Auto" loading="lazy" />
+          <div class="about-badge">
+            <span class="about-badge-value">15+</span>
+            <span class="about-badge-label">ans d'exigence<br />automobile</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-head section-head--left reveal">
+            <p class="kicker"><span class="kicker-line"></span>À propos de Jenna Auto</p>
+            <h2>L'excellence n'est pas un <em>hasard</em>, c'est une méthode</h2>
+          </div>
+          <p class="reveal" data-delay="1">
+            Fondée à Alger, Jenna Auto est née d'une passion : celle de l'automobile
+            et du service client. Notre showroom réunit des véhicules soigneusement
+            sourcés — importations récentes et reprises premium — inspectés,
+            certifiés et préparés par nos techniciens.
+          </p>
+          <p class="reveal" data-delay="1">
+            Nous croyons qu'acheter une voiture doit être aussi pleasant que le
+            premier tour de clé. D'où notre promesse : transparence totale,
+            prix affichés sans surprise et un conseiller dédié du premier
+            contact à l'entretien.
+          </p>
+
+          <ul class="about-checks reveal" data-delay="2">
+            <li><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg>Inspection en 150 points</li>
+            <li><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg>Historique &amp; provenance vérifiés</li>
+            <li><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg>Garantie jusqu'à 24 mois</li>
+            <li><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg>Essai routier sans engagement</li>
+          </ul>
+
+          <div class="about-sign reveal" data-delay="3">
+            <div class="about-sign-avatar">KY</div>
+            <div>
+              <p class="about-sign-name">Karim Yeces</p>
+              <p class="about-sign-role">Fondateur &amp; Directeur de Jenna Auto</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ÉTAPES ==================== -->
+    <section class="steps" aria-label="Comment ça marche">
+      <div class="container steps-grid">
+        <div class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Sélectionnez</h3>
+          <p>Parcourez la collection ou confiez-nous vos critères : nous sourçons le véhicule idéal.</p>
+        </div>
+        <div class="step reveal" data-delay="1">
+          <span class="step-num">02</span>
+          <h3>Essayez</h3>
+          <p>Réservez un essai routier au showroom ou livrez le véhicule pour un essai à domicile.</p>
+        </div>
+        <div class="step reveal" data-delay="2">
+          <span class="step-num">03</span>
+          <h3>Financez</h3>
+          <p>Choisissez la formule qui vous convient : crédit, reprise ou paiement comptant.</p>
+        </div>
+        <div class="step reveal" data-delay="3">
+          <span class="step-num">04</span>
+          <h3>Roulez</h3>
+          <p>Livraison clé en main, garantie incluse et suivi après-vente pour la durée de vie du véhicule.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TÉMOIGNAGES ==================== -->
+    <section class="section section-alt" id="temoignages">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-line"></span>Témoignages</p>
+          <h2>Ils nous ont fait <em>confiance</em></h2>
+        </div>
+
+        <div class="slider reveal" id="slider">
+          <div class="slider-viewport">
+            <div class="slider-track" id="sliderTrack">
+              <figure class="slide is-active">
+                <div class="slide-stars" aria-label="5 étoiles sur 5">
+                  <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg>
+                </div>
+                <blockquote>
+                  « Un accompagnement irréprochable du premier appel à la livraison.
+                  J'ai obtenu mon financement en 48h et ma voiture était impeccable,
+                  livrée à domicile avec un full car wash. Je recommande les yeux fermés. »
+                </blockquote>
+                <figcaption>
+                  <span class="slide-avatar">KB</span>
+                  <span>
+                    <strong>Karim B.</strong>
+                    <em>Entrepreneur · Alger</em>
+                  </span>
+                </figcaption>
+              </figure>
+
+              <figure class="slide">
+                <div class="slide-stars" aria-label="5 étoiles sur 5">
+                  <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg>
+                </div>
+                <blockquote>
+                  « J'hésitais depuis des mois à me décider. L'équipe a pris le temps
+                  de comprendre mes besoins, m'a proposé trois essais différents et
+                  n'a jamais cherché à me vendre plus que nécessaire. Rare et précieux. »
+                </blockquote>
+                <figcaption>
+                  <span class="slide-avatar">SL</span>
+                  <span>
+                    <strong>Sarah L.</strong>
+                    <em>Médecin · Bab Ezzouar</em>
+                  </span>
+                </figcaption>
+              </figure>
+
+              <figure class="slide">
+                <div class="slide-stars" aria-label="5 étoiles sur 5">
+                  <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7-6.2-3.6L5.8 21l1.4-7L2 9.4l7-.8Z"/></svg>
+                </div>
+                <blockquote>
+                  « Reprise de mon ancien véhicule au meilleur prix, dossier de crédit
+                  bouclé en deux jours, et la sportive de mes rêves au garage.
+                  Jenna Auto a transformé une procédure administrative en plaisir. »
+                </blockquote>
+                <figcaption>
+                  <span class="slide-avatar">YM</span>
+                  <span>
+                    <strong>Yanis M.</strong>
+                    <em>Coach sportif · Hydra</em>
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-btn" id="sliderPrev" aria-label="Témoignage précédent">
+              <svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Choisir un témoignage"></div>
+            <button class="slider-btn" id="sliderNext" aria-label="Témoignage suivant">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="cta-banner">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2>Prêt à trouver <em>votre</em> prochaine voiture&nbsp;?</h2>
+          <p>Notre équipe vous répond en moins de 2 heures ouvrées.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-gold">Prendre rendez-vous</a>
+          <a href="tel:+213770000000" class="btn btn-ghost">Appeler le showroom</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-line"></span>Contact</p>
+          <h2>Parlons de <em>votre projet</em></h2>
+          <p class="section-sub">Une question, un essai à réserver, une estimation à obtenir ?
+            Écrivez-nous ou passez au showroom.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Adresse</h3>
+                <p>12, Route de Zeralda — Chéraga<br />Alger, Algérie</p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              </div>
+              <div>
+                <h3>Téléphone</h3>
+                <p><a href="tel:+213770000000">+213 (0) 770 00 00 00</a><br />
+                   <a href="tel:+21321000000">+213 (0) 21 00 00 00</a></p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6L22 7"/></svg>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:contact@jenna-auto.dz">contact@jenna-auto.dz</a><br />
+                   <a href="mailto:ventes@jenna-auto.dz">ventes@jenna-auto.dz</a></p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              </div>
+              <div>
+                <h3>Horaires</h3>
+                <p>Samedi – Jeudi : 9h00 – 19h00<br />Vendredi : 14h00 – 19h00</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="contact-form-wrap reveal" data-delay="1">
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3>Envoyez-nous un message</h3>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="fName">Nom complet *</label>
+                  <input type="text" id="fName" name="name" placeholder="Votre nom" autocomplete="name" required />
+                  <span class="form-error" data-error-for="fName"></span>
+                </div>
+                <div class="form-field">
+                  <label for="fPhone">Téléphone *</label>
+                  <input type="tel" id="fPhone" name="phone" placeholder="+213 ..." autocomplete="tel" required />
+                  <span class="form-error" data-error-for="fPhone"></span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="fEmail">Email *</label>
+                  <input type="email" id="fEmail" name="email" placeholder="vous@exemple.com" autocomplete="email" required />
+                  <span class="form-error" data-error-for="fEmail"></span>
+                </div>
+                <div class="form-field">
+                  <label for="fSubject">Sujet</label>
+                  <select id="fSubject" name="subject">
+                    <option value="essai">Réserver un essai routier</option>
+                    <option value="achat">Achat d'un véhicule</option>
+                    <option value="reprise">Vente / reprise</option>
+                    <option value="financement">Financement / crédit</option>
+                    <option value="autre">Autre demande</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="fMessage">Message *</label>
+                <textarea id="fMessage" name="message" rows="5" placeholder="Décrivez votre projet, le modèle qui vous intéresse..." required></textarea>
+                <span class="form-error" data-error-for="fMessage"></span>
+              </div>
+              <button type="submit" class="btn btn-gold btn-block" id="submitBtn">
+                Envoyer le message
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+              <p class="form-note">* Champs obligatoires — vos données restent confidentielles.</p>
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <h3>Message envoyé avec succès&nbsp;!</h3>
+              <p>Merci pour votre confiance. Un conseiller Jenna Auto vous
+                 recontacte sous 2 heures ouvrées.</p>
+              <button class="btn btn-ghost" id="successReset">Envoyer un autre message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="logo">
+          <svg class="logo-emblem" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 6 L54 32 L32 58 L10 32 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <text x="32" y="40" class="logo-letter" text-anchor="middle">J</text>
+          </svg>
+          <span class="logo-text">JENNA<em>AUTO</em></span>
+        </a>
+        <p>Showroom de véhicules premium à Alger. Sélection exigeante,
+          service conciergerie et passion depuis plus de quinze ans.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4.5h-3A4.5 4.5 0 0 0 9.5 9v2.5H7V15h2.5v7H13v-7h3l.5-3.5H13V9a1 1 0 0 1 1-1Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a>
+          <a href="https://wa.me/213770000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.8 8.5c.3-.6 1-.5 1.2 0l.5 1.1c.1.3 0 .6-.2.8l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.8-.2l1.1.5c.5.2.6.9 0 1.2-.6.4-1.4.5-2.1.2a8 8 0 0 1-4.4-4.4c-.3-.7-.2-1.5.2-2.1Z"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Liens rapides">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#vehicules">Véhicules</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Nos services">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Achat &amp; vente</a></li>
+          <li><a href="#services">Financement</a></li>
+          <li><a href="#services">Assurance</a></li>
+          <li><a href="#services">Entretien</a></li>
+          <li><a href="#services">Livraison</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>12, Route de Zeralda — Chéraga, Alger</li>
+          <li><a href="tel:+213770000000">+213 (0) 770 00 00 00</a></li>
+          <li><a href="mailto:contact@jenna-auto.dz">contact@jenna-auto.dz</a></li>
+          <li>Sam – Jeu : 9h – 19h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> Jenna Auto — Tous droits réservés.</p>
+        <p>Showroom premium · Alger, Algérie</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL VÉHICULE ==================== -->
+  <div class="modal" id="carModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <button class="modal-close" data-close aria-label="Fermer la fiche">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+        <span class="car-badge" id="modalBadge" hidden></span>
+      </div>
+      <div class="modal-body">
+        <p class="modal-cat" id="modalCat"></p>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-specs" id="modalSpecs"></div>
+        <ul class="modal-features" id="modalFeatures"></ul>
+        <div class="modal-actions">
+          <button class="btn btn-gold" id="modalEssai">Réserver un essai</button>
+          <a href="#contact" class="btn btn-ghost" data-close>Poser une question</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOTTANTS ==================== -->
+  <div class="float-actions">
+    <a class="whatsapp-float" href="https://wa.me/213770000000?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20v%C3%A9hicules." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.8 8.5c.3-.6 1-.5 1.2 0l.5 1.1c.1.3 0 .6-.2.8l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.8-.2l1.1.5c.5.2.6.9 0 1.2-.6.4-1.4.5-2.1.2a8 8 0 0 1-4.4-4.4c-.3-.7-.2-1.5.2-2.1Z"/></svg>
+    </a>
+    <button class="to-top" id="toTop" aria-label="Revenir en haut">
+      <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
